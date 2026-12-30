@@ -38,7 +38,7 @@ print (f"your ran {distance}km")
 
 is_student = False
 for_sale = True
-is_onlinen
+is_online = False
 
 if for_sale :
     print ("That item is for sale")
@@ -51,3 +51,8 @@ if  is_student:
     print("You are a student")
 else :
     print("You are NOT a student")
+
+if is_online:
+    print("you are online")
+else:
+    print("You are offline")
